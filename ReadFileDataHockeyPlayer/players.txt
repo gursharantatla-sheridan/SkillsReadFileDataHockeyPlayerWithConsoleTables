@@ -1,0 +1,8 @@
+Sidney Crosby,87,1200,550
+Connor McDavid,97,600,350
+Alexander Ovechkin,8,1100,820
+Auston Matthews,34,500,300
+Leon Draisaitl,29,650,400
+Nathan MacKinnon,29,700,380
+Patrick Kane,88,1150,470
+Steven Stamkos,91,950,520
